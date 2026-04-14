@@ -16,6 +16,6 @@ A medical donation platform designed to reduce medicine wastage and help needy p
 To connect donors, receivers, and NGOs efficiently.
 
 ## 🛠️ Tech Stack:
-- Frontend: HTML, CSS, JavaScript
-- Backend: Node.js
-- Database: MongoDB
+- Frontend: react19,vite,radix ui,framer motion
+- Backend: Node.js,express.js,jwt
+- Database: postgreSql
